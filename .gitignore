@@ -1,0 +1,6 @@
+# fournier-io6/sql-snippets
+.DS_Store
+.env.local
+*.log
+*.db
+*.sqlite
